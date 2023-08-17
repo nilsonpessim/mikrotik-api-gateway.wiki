@@ -14,7 +14,7 @@
 
 * Métodos HTTP:
    * [Método GET](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Method-GET)
-   * [Método POST]()
-   * [Método DELETE]()
-   * [Método PATCH]()
-   * [Método PUT]()
+   * Método POST
+   * Método DELETE
+   * Método PATCH
+   * Método PUT
