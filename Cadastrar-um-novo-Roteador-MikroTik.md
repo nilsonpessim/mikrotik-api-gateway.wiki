@@ -14,7 +14,7 @@
 
 ---
 
-* Lista de Lista de Roteadores MikroTik, para acessar e alterar as informações, clique sobre o nome.
+* Lista de Roteadores MikroTik, para acessar e alterar as informações, clique sobre o nome.
 
 ![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/5588812a-0080-4a6e-8676-ffbb82ac5bc2)
 
