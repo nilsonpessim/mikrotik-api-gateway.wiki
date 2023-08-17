@@ -1,4 +1,4 @@
-## Comandos GET:
+## Os comandos utilizados, foram usados com o POSTMAN
 
 ---
 
