@@ -12,4 +12,9 @@
 
 * [Instalação no Ubuntu 20.04 - LAMP](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Install-on-Ubuntu-20.04-Server-%E2%80%90-LAMP)
 
-* [Comandos GET](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Comandos-GET)
+* Métodos HTTP:
+   * [Método GET](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Method-GET)
+   * [Método POST]()
+   * [Método DELETE]()
+   * [Método PATCH]()
+   * [Método PUT]()
