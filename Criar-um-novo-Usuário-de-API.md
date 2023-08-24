@@ -14,22 +14,31 @@
 
 * Preencha as informações conforme preferencia, e clique no botão [ Cadastrar ]
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/3eed2be5-dfc9-42bc-a526-8d5eb27003c8)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/f4e502aa-36a1-4d6a-99cd-8eb60dde5c7d)
+
 
 ---
 
 * Lista de Usuários de API, para acessar e alterar as informações, clique sobre o nome.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/5ef037c9-9376-44b2-9292-aece8ed50944)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/2b40a8b6-d5eb-4a88-90f0-cc7dbc974f07)
 
 ---
 
 ### O que é possível realizar na página do usuário ?
-* Alterar as informações básicas.
+* Alterar o nome de identificador do usuário.
+* Configurar acesso através de networks IPv4 e IPv6, o usuário só consegue autenticar se seu acesso vier da network cadastrada.
 * Habilitar/Desabilitar usuário, impedindo que o mesmo não consiga fazer login.
-* Permissões conexão aos roteadores, o usuário só consegue se conectar aos roteadores que forem permitidos.
+* Permissões de conexão aos roteadores, o usuário só consegue se conectar aos roteadores que forem permitidos.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/710cbab5-1787-416c-9be7-9a226efba587)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/61eec8e0-774f-4ed1-9016-fef0f12fc04d)
+
+---
+
+### Teste de Conexão
+
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/6c04f91a-828a-43f1-9e3b-70908cfe51ac)
+
 
 
 
