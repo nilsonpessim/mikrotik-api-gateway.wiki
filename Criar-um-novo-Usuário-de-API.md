@@ -13,6 +13,8 @@
 ---
 
 * Preencha as informações conforme preferencia, e clique no botão [ Cadastrar ]
+* Os dados de usuário e senha são gerados randomicamente e não podem ser alterados pela interface gráfica.
+* As configurações de IPv4 e IPv6 são setadas para **( * )**
 
 ![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/f4e502aa-36a1-4d6a-99cd-8eb60dde5c7d)
 
