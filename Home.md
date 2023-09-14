@@ -12,7 +12,9 @@
 
 * [Instalação no Ubuntu 20.04 - LAMP](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Install-on-Ubuntu-20.04-Server-%E2%80%90-LAMP)
 
-* Métodos HTTP:
+* [Documentação da API REST](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Como-utilizar-a-API-REST)
+
+* Métodos HTTP [Usando o Postman]:
    * [Método GET](https://github.com/nilsonpessim/mikrotik-api-gateway/wiki/Method-GET)
    * Método POST
    * Método DELETE
