@@ -279,7 +279,7 @@ Existem duas teclas especiais: .proplist e .query, que são usadas com a palavra
 * O '.proplist' é a chave para criar .proplist. Os valores podem ser uma única string com valores separados por vírgula:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/interface/print
+httpS://api.techlabs.net.br/rest/mikrotik/1/interface/print
 data: {".proplist":"name,type"}
 ```
 
@@ -288,7 +288,7 @@ data: {".proplist":"name,type"}
 	"success": "true",
 	"result": [
 		{
-			"name": "ether1",
+		        "name": "ether1",
 			"type": "ether"
 		}
 	]
@@ -298,7 +298,7 @@ data: {".proplist":"name,type"}
 * ou uma string:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/interface/print
+https://api.techlabs.net.br/rest/mikrotik/1/interface/print
 data: {".proplist":["name","type"]}
 ```
 
@@ -317,7 +317,7 @@ data: {".proplist":["name","type"]}
 * Por exemplo, retorne o endereço e as propriedades da interface da lista IP/endereço:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/ip/address/print
+https://api.techlabs.net.br/rest/mikrotik/1/ip/address/print
 data: {"_proplist": ["address","interface"]}
 ```
 
@@ -355,7 +355,7 @@ data: {"_proplist": ["address","interface"]}
 * A .query é a chave usada para criar uma pilha de consultas. O valor é uma lista de palavras de consulta. Por exemplo, esta solicitação POST:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/interface/print
+https://api.techlabs.net.br/rest/mikrotik/1/interface/print
 data: {".query":["type=ether","type=vlan","#|!"]}
 ```
 
@@ -395,7 +395,7 @@ data: {".query":["type=ether","type=vlan","#|!"]}
 * Por exemplo, vamos combinar 'query' e 'proplist', para retornar as propriedades ' .id ', 'address' e 'interface' para todos os registros dinâmicos e registros com a rede 192.168.0.0:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/ip/address/print
+https://api.techlabs.net.br/rest/mikrotik/1/ip/address/print
 data: {".proplist": [".id","address","interface"], ".query": ["network=192.168.0.0","dynamic=true","#|"]}
 ```
 
@@ -419,7 +419,7 @@ Se o comando for executado indefinidamente, o tempo limite será atingido e a co
 * Por exemplo, vamos ver o que obtemos quando o comando ping excede o tempo limite e como evitar isso adicionando um parâmetro de contagem:
 
 ```
-http://192.168.2.2/rest/mikrotik/1/ping
+https://api.techlabs.net.br/rest/mikrotik/1/ping
 data: {"address":"10.155.101.1"}
 ```
 
@@ -428,7 +428,7 @@ Error: Timeout was reached
 ```
 
 ```
-http://192.168.2.2/rest/mikrotik/1/ping
+https://api.techlabs.net.br/rest/mikrotik/1/ping
 data: {"address":"172.23.16.1","count":"4"}
 ```
 
