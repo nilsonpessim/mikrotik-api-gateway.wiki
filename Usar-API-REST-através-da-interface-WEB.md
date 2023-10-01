@@ -2,13 +2,13 @@
 
 * Lista de Roteadores MikroTik, clique sobre o nome.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/5588812a-0080-4a6e-8676-ffbb82ac5bc2)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/6ad9a05d-1386-44b9-a50f-b7ceb7e77963)
 
 ---
 
 * Clique no botão [ </> ]
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/6682df14-3ec0-4acb-8c90-60d87389a6ac)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/9a36709a-27e6-4e69-a167-01fff294743a)
 
 ---
 
