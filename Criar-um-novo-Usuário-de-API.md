@@ -1,14 +1,14 @@
 ### Para criar um novo usuário para utilizar a API é muito fácil.
 
-* Acesse `User API`
+* Acesse `Usuários > API REST`
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/f7a306c1-d4e4-477f-8027-4bcb6fce622c)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/1264b332-d7fc-474e-8954-0d4ec0cd01be)
 
 ---
 
 * Clique no [ + ]
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/04c098dc-9b8a-4ede-994d-767dfb7c7351)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/7a06e34c-3a9e-4d2e-86bd-e2cc5bdb7ad3)
 
 ---
 
@@ -16,14 +16,13 @@
 * Os dados de usuário e senha são gerados randomicamente e não podem ser alterados pela interface gráfica.
 * As configurações de IPv4 e IPv6 são setadas para **( * )**
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/f4e502aa-36a1-4d6a-99cd-8eb60dde5c7d)
-
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/aa14f620-9843-4e20-8f98-98b9178f189b)
 
 ---
 
 * Lista de Usuários de API, para acessar e alterar as informações, clique sobre o nome.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/2b40a8b6-d5eb-4a88-90f0-cc7dbc974f07)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/c3eee590-80cc-4247-bc2e-b3d9e6dab7cd)
 
 ---
 
@@ -33,7 +32,7 @@
 * Habilitar/Desabilitar usuário, impedindo que o mesmo não consiga fazer login.
 * Permissões de conexão aos roteadores, o usuário só consegue se conectar aos roteadores que forem permitidos.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/61eec8e0-774f-4ed1-9016-fef0f12fc04d)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/c848585d-f1da-490a-a7a6-ab52240d90b1)
 
 ---
 
