@@ -2,7 +2,7 @@
 
 * Acesse `Mikrotik e clique no [ + ]`
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/5a712e72-1485-4c11-88b9-00d3bb92649e)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/048c3acc-cb81-43ad-a64e-0d6d88cfb272)
 
 ---
 
@@ -10,13 +10,13 @@
 * URL API Rest: É a URL do seu MikroTik.
 * Usuário/Senha da API: Usuário e Senha para acessar o MikroTik, cadastrado em */system/user*
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/11c57cd6-0e6e-45ec-93e9-1485f9e6b332)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/d06f092e-505f-489e-be67-530349f24262)
 
 ---
 
 * Lista de Roteadores MikroTik, para acessar e alterar as informações, clique sobre o nome.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/5588812a-0080-4a6e-8676-ffbb82ac5bc2)
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/6ad9a05d-1386-44b9-a50f-b7ceb7e77963)
 
 ---
 
@@ -24,7 +24,8 @@
 * Alterar as informações básicas.
 * Habilitar/Desabilitar roteador, impedindo que o mesmo seja exibido quando o usuário passar o comando `/rest/mikrotik`.
 
-![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/6682df14-3ec0-4acb-8c90-60d87389a6ac)
+
+![image](https://github.com/nilsonpessim/mikrotik-api-gateway/assets/6774062/9a36709a-27e6-4e69-a167-01fff294743a)
 
 
 
