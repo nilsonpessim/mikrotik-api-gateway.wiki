@@ -1,0 +1,14 @@
+## Ocultar informações da Página Home
+
+As informações contidas na página Home é apenas para demonstrar as funcionalidades e informações sobre o projeto, porém podem ser desativadas, sem a necessidade de grandes alterações de código.
+
+Desde o início do desenvolvimento já estava previsto essa funcionalidade, para desativar é muito simples:
+
+* Abra o arquivo ```app.php``` na raiz do projeto, e altere o valor da constante ```HOME``` para ```false```:
+
+```
+// CONFIGURAÇÕES DA PAGINA HOME
+define("HOME", false);
+```
+
+Após a alteração, quando a rota ```/``` for chamada, será redirecionado para ```/mikrotik```, página que contém a listagem dos roteadores MikroTiks.
